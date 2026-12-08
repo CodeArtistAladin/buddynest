@@ -1,0 +1,17 @@
+/config.local.php
+**/config.local.php
+/details of infintyfree.txt
+**/details of infintyfree.txt
+.env
+.env.*
+!.env.example
+/node_modules/
+/dist/
+/build/
+/coverage/
+/standalone-dist/
+/data/*.json
+/previous version/node_modules/
+/previous version/dist/
+/previous version/*.zip
+*.log
